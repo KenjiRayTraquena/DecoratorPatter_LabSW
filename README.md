@@ -12,4 +12,6 @@ Dynamic Enhancements: Additions like Milk, Sugar, Caramel Syrup, or Whipped Crea
 Combinability: Customers should be able to combine multiple additions (e.g., an Espresso with Milk and Caramel).
 
 Interface Consistency: All components (basic coffee and additions) should share a common interface so that additions can wrap other additions or the base coffee.
-<img width="527" height="435" alt="image" src="https://github.com/user-attachments/assets/c748f3bb-38a2-4613-89b4-b7e956c3b7f2" />
+
+<img width="527" height="435" alt="image" src="https://github.com/user-attachments/assets/090ba438-b3d6-49cd-b740-c255751d65ea" />
+
